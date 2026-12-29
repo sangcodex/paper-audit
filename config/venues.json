@@ -1,0 +1,434 @@
+{
+  "policy": {
+    "allow_workshops": false,
+    "allow_findings": false,
+    "allow_top_journals_general": false,
+    "allow_journal_hosted_conference_tracks": true
+  },
+  "venues": [
+    {
+      "canonical": "CVPR",
+      "domain": "Computer Vision",
+      "openalex_source_ids": ["S4210176548"],
+      "exact_names": [
+        "ieee/cvf conference on computer vision and pattern recognition",
+        "ieee conference on computer vision and pattern recognition",
+        "ieee computer society conference on computer vision and pattern recognition",
+        "computer vision and pattern recognition"
+      ],
+      "doi_patterns": ["^10\\.1109/cvpr\\d*\\.\\d{4}\\."],
+      "url_patterns": ["openaccess\\.thecvf\\.com/content/CVPR\\d{4}/papers/"],
+      "dblp_prefixes": ["conf/cvpr/"]
+    },
+    {
+      "canonical": "ICCV",
+      "domain": "Computer Vision",
+      "openalex_source_ids": ["S4306419272", "S4210224295"],
+      "exact_names": [
+        "ieee/cvf international conference on computer vision",
+        "ieee international conference on computer vision",
+        "international conference on computer vision"
+      ],
+      "doi_patterns": ["^10\\.1109/iccv\\d*\\.\\d{4}\\."],
+      "url_patterns": ["openaccess\\.thecvf\\.com/content/ICCV\\d{4}/papers/"],
+      "dblp_prefixes": ["conf/iccv/"]
+    },
+    {
+      "canonical": "ECCV",
+      "domain": "Computer Vision",
+      "openalex_source_ids": ["S4306418321"],
+      "exact_names": [
+        "european conference on computer vision"
+      ],
+      "doi_patterns": [],
+      "url_patterns": ["ecva\\.net/papers/eccv_\\d{4}/papers_ECCV/"],
+      "dblp_prefixes": ["conf/eccv/"]
+    },
+    {
+      "canonical": "NeurIPS",
+      "domain": "Machine Learning",
+      "openalex_source_ids": ["S4363606243"],
+      "exact_names": [
+        "neural information processing systems",
+        "advances in neural information processing systems",
+        "conference on neural information processing systems"
+      ],
+      "doi_patterns": ["^10\\.52202/"],
+      "url_patterns": [
+        "papers\\.nips\\.cc/paper_files/paper/\\d{4}/",
+        "proceedings\\.neurips\\.cc/paper_files/paper/\\d{4}/"
+      ],
+      "dblp_prefixes": ["conf/nips/", "conf/neurips/"]
+    },
+    {
+      "canonical": "ICML",
+      "domain": "Machine Learning",
+      "openalex_source_ids": ["S4306419644"],
+      "exact_names": [
+        "international conference on machine learning",
+        "proceedings of the international conference on machine learning"
+      ],
+      "doi_patterns": [],
+      "url_patterns": ["proceedings\\.mlr\\.press/v\\d+/"],
+      "dblp_prefixes": ["conf/icml/"]
+    },
+    {
+      "canonical": "ICLR",
+      "domain": "Machine Learning",
+      "openalex_source_ids": ["S4306419637"],
+      "exact_names": [
+        "international conference on learning representations"
+      ],
+      "doi_patterns": [],
+      "url_patterns": ["proceedings\\.iclr\\.cc/paper_files/paper/\\d{4}/"],
+      "dblp_prefixes": ["conf/iclr/"]
+    },
+    {
+      "canonical": "AAAI",
+      "domain": "Artificial Intelligence",
+      "openalex_source_ids": ["S4210191458"],
+      "exact_names": [
+        "proceedings of the aaai conference on artificial intelligence",
+        "aaai conference on artificial intelligence"
+      ],
+      "doi_patterns": ["^10\\.1609/aaai\\.v\\d+"],
+      "url_patterns": ["ojs\\.aaai\\.org/index\\.php/AAAI/article/view/"],
+      "dblp_prefixes": ["conf/aaai/"]
+    },
+    {
+      "canonical": "IJCAI",
+      "domain": "Artificial Intelligence",
+      "openalex_source_ids": ["S4306419999"],
+      "exact_names": [
+        "international joint conference on artificial intelligence",
+        "proceedings of the international joint conference on artificial intelligence"
+      ],
+      "doi_patterns": ["^10\\.24963/ijcai\\.\\d{4}/"],
+      "url_patterns": ["ijcai\\.org/proceedings/\\d{4}/"],
+      "dblp_prefixes": ["conf/ijcai/"]
+    },
+    {
+      "canonical": "ACL",
+      "domain": "Natural Language Processing",
+      "openalex_source_ids": ["S4393915740"],
+      "exact_names": [
+        "annual meeting of the association for computational linguistics",
+        "proceedings of the annual meeting of the association for computational linguistics"
+      ],
+      "doi_patterns": ["^10\\.18653/v1/\\d{4}\\.acl-(long|short|main)\\.\\d+$"],
+      "url_patterns": ["aclanthology\\.org/(\\d{4}\\.acl-(long|short|main)\\.\\d+|P\\d{2}-[12]\\d{3})/?$"],
+      "dblp_prefixes": ["conf/acl/"]
+    },
+    {
+      "canonical": "EMNLP",
+      "domain": "Natural Language Processing",
+      "openalex_source_ids": ["S4306418267"],
+      "exact_names": [
+        "conference on empirical methods in natural language processing",
+        "proceedings of the conference on empirical methods in natural language processing"
+      ],
+      "doi_patterns": ["^10\\.18653/v1/\\d{4}\\.emnlp-(main|long|short)\\.\\d+$"],
+      "url_patterns": ["aclanthology\\.org/(\\d{4}\\.emnlp-(main|long|short)\\.\\d+|D\\d{2}-[12]\\d{3})/?$"],
+      "dblp_prefixes": ["conf/emnlp/"]
+    },
+    {
+      "canonical": "NAACL",
+      "domain": "Natural Language Processing",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "conference of the north american chapter of the association for computational linguistics"
+      ],
+      "doi_patterns": ["^10\\.18653/v1/\\d{4}\\.naacl-(long|short|main)\\.\\d+$"],
+      "url_patterns": ["aclanthology\\.org/(\\d{4}\\.naacl-(long|short|main)\\.\\d+|N\\d{2}-[12]\\d{3})/?$"],
+      "dblp_prefixes": ["conf/naacl/"]
+    },
+    {
+      "canonical": "SIGGRAPH",
+      "domain": "Computer Graphics",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "acm siggraph conference proceedings",
+        "special interest group on computer graphics and interactive techniques conference"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/siggraph/", "conf/siggrapha/"],
+      "journal_track": {
+        "openalex_source_ids": ["S185367456"],
+        "issns": ["0730-0301", "1557-7368"],
+        "container_names": ["acm transactions on graphics"],
+        "issues": ["4", "6"]
+      }
+    },
+    {
+      "canonical": "KDD",
+      "domain": "Data Mining",
+      "openalex_source_ids": ["S4306420424"],
+      "exact_names": [
+        "acm sigkdd conference on knowledge discovery and data mining",
+        "proceedings of the acm sigkdd conference on knowledge discovery and data mining"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/kdd/"]
+    },
+    {
+      "canonical": "WWW",
+      "domain": "Web & Data",
+      "openalex_source_ids": ["S4306421043"],
+      "exact_names": [
+        "the web conference",
+        "acm web conference",
+        "proceedings of the acm web conference",
+        "international world wide web conference"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/www/"]
+    },
+    {
+      "canonical": "SIGIR",
+      "domain": "Information Retrieval",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "international acm sigir conference on research and development in information retrieval",
+        "proceedings of the international acm sigir conference on research and development in information retrieval"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/sigir/"]
+    },
+    {
+      "canonical": "VLDB",
+      "domain": "Databases",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "international conference on very large data bases"
+      ],
+      "doi_patterns": ["^10\\.14778/"],
+      "url_patterns": ["vldb\\.org/pvldb/"],
+      "dblp_prefixes": ["conf/vldb/"],
+      "journal_track": {
+        "openalex_source_ids": ["S4210226185"],
+        "issns": ["2150-8097"],
+        "container_names": ["proceedings of the vldb endowment"],
+        "issues": []
+      }
+    },
+    {
+      "canonical": "SIGMOD",
+      "domain": "Databases",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "acm sigmod international conference on management of data"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/sigmod/"],
+      "journal_track": {
+        "openalex_source_ids": [],
+        "issns": ["2836-6573"],
+        "container_names": ["proceedings of the acm on management of data"],
+        "issues": []
+      }
+    },
+    {
+      "canonical": "ICDE",
+      "domain": "Databases",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "ieee international conference on data engineering"
+      ],
+      "doi_patterns": ["^10\\.1109/icde\\d*\\.\\d{4}\\."],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/icde/"]
+    },
+    {
+      "canonical": "OSDI",
+      "domain": "Operating Systems",
+      "openalex_source_ids": ["S4306420647"],
+      "exact_names": [
+        "operating systems design and implementation",
+        "usenix symposium on operating systems design and implementation"
+      ],
+      "doi_patterns": [],
+      "url_patterns": ["usenix\\.org/conference/osdi\\d{2}/presentation/"],
+      "dblp_prefixes": ["conf/osdi/"]
+    },
+    {
+      "canonical": "SOSP",
+      "domain": "Operating Systems",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "symposium on operating systems principles",
+        "acm sigops symposium on operating systems principles"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/sosp/"]
+    },
+    {
+      "canonical": "NSDI",
+      "domain": "Networking & Systems",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "networked systems design and implementation",
+        "usenix symposium on networked systems design and implementation"
+      ],
+      "doi_patterns": [],
+      "url_patterns": ["usenix\\.org/conference/nsdi\\d{2}/presentation/"],
+      "dblp_prefixes": ["conf/nsdi/"]
+    },
+    {
+      "canonical": "SIGCOMM",
+      "domain": "Networking",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "acm sigcomm conference",
+        "proceedings of the acm sigcomm conference"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/sigcomm/"]
+    },
+    {
+      "canonical": "ASPLOS",
+      "domain": "Computer Architecture & Systems",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "architectural support for programming languages and operating systems",
+        "acm international conference on architectural support for programming languages and operating systems"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/asplos/"]
+    },
+    {
+      "canonical": "ISCA",
+      "domain": "Computer Architecture",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "international symposium on computer architecture",
+        "acm/ieee international symposium on computer architecture"
+      ],
+      "doi_patterns": ["^10\\.1109/isca\\d*\\.\\d{4}\\."],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/isca/"]
+    },
+    {
+      "canonical": "PACMPL (POPL/PLDI/ICFP/OOPSLA)",
+      "domain": "Programming Languages",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "symposium on principles of programming languages",
+        "programming language design and implementation"
+      ],
+      "doi_patterns": ["^10\\.1145/"],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/popl/", "conf/pldi/", "conf/icfp/", "conf/oopsla/"],
+      "journal_track": {
+        "openalex_source_ids": [],
+        "issns": ["2475-1421"],
+        "container_names": ["proceedings of the acm on programming languages"],
+        "issues": ["POPL", "PLDI", "ICFP", "OOPSLA", "OOPSLA1", "OOPSLA2"]
+      }
+    },
+    {
+      "canonical": "ICSE",
+      "domain": "Software Engineering",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "international conference on software engineering",
+        "ieee/acm international conference on software engineering"
+      ],
+      "doi_patterns": ["^10\\.1109/icse\\d*\\.\\d{4}\\."],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/icse/"]
+    },
+    {
+      "canonical": "FSE",
+      "domain": "Software Engineering",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "acm joint european software engineering conference and symposium on the foundations of software engineering",
+        "acm international conference on the foundations of software engineering"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/sigsoft/"],
+      "journal_track": {
+        "openalex_source_ids": [],
+        "issns": ["2994-970X"],
+        "container_names": ["proceedings of the acm on software engineering"],
+        "issues": ["FSE"]
+      }
+    },
+    {
+      "canonical": "CCS",
+      "domain": "Security",
+      "openalex_source_ids": ["S4393917527", "S4306417956"],
+      "exact_names": [
+        "acm sigsac conference on computer and communications security",
+        "proceedings of the acm sigsac conference on computer and communications security"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/ccs/"]
+    },
+    {
+      "canonical": "IEEE S&P",
+      "domain": "Security",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "ieee symposium on security and privacy"
+      ],
+      "doi_patterns": ["^10\\.1109/sp\\d*\\.\\d{4}\\."],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/sp/"]
+    },
+    {
+      "canonical": "USENIX Security",
+      "domain": "Security",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "usenix security symposium"
+      ],
+      "doi_patterns": [],
+      "url_patterns": ["usenix\\.org/conference/usenixsecurity\\d{2}/presentation/"],
+      "dblp_prefixes": ["conf/uss/"]
+    },
+    {
+      "canonical": "NDSS",
+      "domain": "Security",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "network and distributed system security symposium"
+      ],
+      "doi_patterns": ["^10\\.14722/ndss\\.\\d{4}\\."],
+      "url_patterns": ["ndss-symposium\\.org/ndss-paper/"],
+      "dblp_prefixes": ["conf/ndss/"]
+    },
+    {
+      "canonical": "CHI",
+      "domain": "Human-Computer Interaction",
+      "openalex_source_ids": [],
+      "exact_names": [
+        "chi conference on human factors in computing systems",
+        "proceedings of the chi conference on human factors in computing systems"
+      ],
+      "doi_patterns": [],
+      "url_patterns": [],
+      "dblp_prefixes": ["conf/chi/"]
+    }
+  ],
+  "negative_workshop_source_ids": [
+    "S4363607748",
+    "S7407089294",
+    "S7407086083",
+    "S4306419645",
+    "S4387284112"
+  ],
+  "findings_source_ids": [
+    "S4363605144"
+  ]
+}
